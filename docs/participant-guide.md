@@ -435,7 +435,7 @@ is the work.
 
 ## The Exposure score
 
-A **quarter** is 90 simulated days of an organization's fleet. The harness's simulator
+A sample **quarter** defaults to 90 simulated days and can run up to 180 days. The harness's simulator
 publishes the feed's releases, advisories and exploit flags, makes the teams' own deploys,
 sends the scanner's reports, asks for each day's plan and carries it out; your service
 decides the plans. A **held quarter** is a quarter the judges play that is not in your
@@ -451,10 +451,15 @@ nothing at the 50% that makes the folder count, so every failed check costs Expo
 A stage folder that does not count scores nothing. `harness run` on your machine does not
 report this score, because the held quarters are not in your package.
 
+The harness converts the weighted share of full marks to a rating. It interpolates
+linearly between 0% = 1, 50% = 3, 95% = 4 and 100% = 5. It uses the unrounded share
+and rounds the rating to two decimals. For example, 75% earns 3.56 and 97.5% earns
+4.50. The rating divided by five determines the fraction of Exposure points earned.
+
 What the score measures:
 
 - **The zero mark is the starting policy** the stage's spec describes. A service that does
-  exactly what it says scores nothing here, however many checks it passes. The score grows
+  exactly what it says earns a raw score of 0 and a rating of 1. The raw score grows
   with how much of the distance from that policy's loss to no loss at all the service
   covers. A quarter that loses more than the starting policy also scores 0.
 - **No quarter reaches 100.** Every held quarter has exposures that hold for some days
