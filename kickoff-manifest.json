@@ -31,7 +31,7 @@
   "challenges/toy/test/stage_3/test_concurrency.py": "24bb15079739fa8f101d072b6af4bc074ee4566bf8cd565dbe83cd873bf4e6f4",
   "challenges/toy/test/stage_4/test_increment_by.py": "82129e199950ecb02dc258ca66379d5e35c59e155d87bd5ab2f96cc3e88cfb0d",
   "challenges/toy/vocabulary.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
-  "docs/participant-guide.md": "a3d34a45991233b3605aab3d643e90974d4b60344fdd15142679d02b949998d0",
+  "docs/participant-guide.md": "4b324378b6ac946a477591296b6faefaa48c3e31aed54ef62ad5c54418c77d5d",
   "harness/Dockerfile": "34ea5a6e447f81434df9f81c3d291198da959880d068c67ea4dbe810629db2ad",
   "harness/__init__.py": "d18f143c5d686b1f9ae5f823c205961dbf89e48fad3e3345eb4583f866cbafe2",
   "harness/__main__.py": "03305d3f394ff00dd4fdfc3953628e0e9df1fa34a63f64918d82708a6db64238",
