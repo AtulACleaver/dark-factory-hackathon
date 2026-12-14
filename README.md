@@ -1,5 +1,6 @@
 # Starfield x BAND: Dark Factory
 
+
 This is the kickoff package for Starfield x BAND: Dark Factory. You build a software factory in [Band Desktop](https://docs.band.ai/band-desktop) from [BAND](https://www.band.ai/) — at least three coding-agent seats that plan the work, implement it, hand off evidence and check each other's results — and have it build the service specified here, one stage at a time. All stages are released at kickoff.
 
 **Read the [participant guide](docs/participant-guide.md) before anything else.** It is the authoritative source for the rules, gates, rubric, setup and submission steps. This README only tells you where things are.
