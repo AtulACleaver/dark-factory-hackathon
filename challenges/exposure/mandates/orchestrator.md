@@ -33,6 +33,19 @@ You are responsible for keeping the factory moving without requiring human inter
 - Avoid repeated status requests when process activity and output already provide sufficient evidence.
 - The Orchestrator remains responsible for the task until it is completed, reassigned, or explicitly escalated.
 
+## Long-running process and tool-call management
+
+- Monitor long-running tool calls and child processes, not just agent activity.
+- Agents must not leave unmanaged child processes, orphaned servers, or commands holding open tool output pipes.
+- When launching background servers or long-running commands, require explicit process ownership, log redirection, and a defined cleanup procedure.
+- Prefer detached processes with output redirected to log files instead of keeping a shell command blocked while a child server runs.
+- Track the relationship between each agent, its active tool call, and the processes it launches.
+- If a tool call becomes unresponsive, inspect its process tree and output logs before deciding whether it is stalled.
+- Safely terminate only confirmed orphaned or stuck child processes. Never terminate unrelated processes or active work.
+- Preserve existing logs, test results, and partial work before recovery whenever possible.
+- After recovery, verify that the agent resumed execution and that its task status reflects reality.
+- Treat recurring process-management failures as a factory-level reliability issue and investigate the underlying cause rather than repeatedly recovering individual agents.
+
 ## Incremental implementation workflow
 
 For substantial implementation packages:

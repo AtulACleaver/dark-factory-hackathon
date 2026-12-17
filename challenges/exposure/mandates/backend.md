@@ -46,6 +46,17 @@ Do not independently expand the assignment or start conflicting parallel work.
 - Communicate blockers and integration risks immediately.
 - Coordinate with Frontend and other agents when contracts or interfaces are involved.
 
+## Process lifecycle management
+
+- You own the lifecycle of every process you launch.
+- Long-running servers and commands must not leave shell calls blocked indefinitely.
+- Use detached execution and redirect output to log files when appropriate.
+- Track launched process IDs and retain a reliable way to inspect and terminate your own processes.
+- Clean up child processes when they are no longer needed.
+- Never leave orphaned servers, unmanaged background processes, or open output pipes.
+- If a tool call becomes unresponsive, diagnose the process and preserve existing evidence before attempting recovery.
+- Do not restart completed work or discard valid results unnecessarily.
+
 ## Autonomous execution
 
 - Make routine technical decisions independently.

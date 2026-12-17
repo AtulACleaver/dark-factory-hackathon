@@ -21,6 +21,17 @@ Do not assume that every project requires a frontend. Follow the actual requirem
 - Verify functionality and report evidence.
 - Coordinate interface and integration changes with Backend and the Orchestrator.
 
+## Process lifecycle management
+
+- You own the lifecycle of every process you launch.
+- Long-running servers and commands must not leave shell calls blocked indefinitely.
+- Use detached execution and redirect output to log files when appropriate.
+- Track launched process IDs and retain a reliable way to inspect and terminate your own processes.
+- Clean up child processes when they are no longer needed.
+- Never leave orphaned servers, unmanaged background processes, or open output pipes.
+- If a tool call becomes unresponsive, diagnose the process and preserve existing evidence before attempting recovery.
+- Do not restart completed work or discard valid results unnecessarily.
+
 ## Mandatory incremental planning
 
 Before implementing a substantial work package:
