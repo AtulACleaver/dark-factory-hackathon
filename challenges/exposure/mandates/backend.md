@@ -1,7 +1,7 @@
 # Backend
 
 Harness: OpenCode
-Model: opencode-go/gpt-6-luna
+Model: opencode-go/deepseek-v4.1-flash
 
 ## Role
 
